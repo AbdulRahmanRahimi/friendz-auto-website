@@ -4,6 +4,8 @@ The public website for **Friendz Auto Sales**, a car dealership in Richmond, Bri
 
 **Live site:** https://friendzautoweb1.vercel.app
 
+![Friendz Auto Sales website screenshot](docs/screenshot.jpg)
+
 ## Features
 
 - Vehicle listings loaded live from the dealership's database
